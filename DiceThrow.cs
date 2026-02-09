@@ -4,6 +4,12 @@
     {
         public int Id { get; set; } = id;
         public List<int> Pips { get; set; } = pips;
-        public int Sum => Pips.Sum();
+        public int Sum()
+        {
+            return Pips
+                .GroupBy(x => x)
+                .Where(g => g.Count() > 1)
+                .Sum(g => g.Key * g.Count());
+        }
     }
 }

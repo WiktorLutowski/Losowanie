@@ -11,6 +11,7 @@ namespace Losowanie
     /// Interaction logic for MainWindow.xaml
     /// </summary>
     public partial class MainWindow : Window, INotifyPropertyChanged
+
     {
         public ObservableCollection<DiceThrow> DiceThrows { get; set; }
         public int FirstDice { get => firstDice; set { firstDice = value; OnPropertyChanged(); } }
@@ -56,7 +57,7 @@ namespace Losowanie
 
             DiceThrows.Add(diceThrow);
 
-            Sum += diceThrow.Sum;
+            Sum += diceThrow.Sum();
         }
 
         private void NewGame_Click(object sender, RoutedEventArgs e)
