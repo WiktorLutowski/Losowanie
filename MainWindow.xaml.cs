@@ -57,7 +57,7 @@ namespace Losowanie
 
             DiceThrows.Add(diceThrow);
 
-            Sum += diceThrow.Sum();
+            Sum += diceThrow.Sum;
         }
 
         private void NewGame_Click(object sender, RoutedEventArgs e)
